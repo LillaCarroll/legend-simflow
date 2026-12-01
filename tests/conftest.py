@@ -46,7 +46,7 @@ def _default_matplotlib_style():
 @pytest.fixture(scope="session")
 def legend_testdata():
     ldata = LegendTestData()
-    ldata.checkout("e41d218")
+    ldata.checkout("8f8b1b1")
     return ldata
 
 
